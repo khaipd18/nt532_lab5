@@ -1,0 +1,36 @@
+# ---- Du lieu ca nhan: KHONG day len GitHub ----
+# Chua anh khuon mat that cua cac thanh vien (du lieu sinh trac hoc)
+Dataset/raw/*
+Dataset/processed/*
+!Dataset/raw/.gitkeep
+!Dataset/processed/.gitkeep
+
+# ---- Mo hinh: qua nang cho git ----
+# 20180402-114759.pb  = 92 MB   (tai tu link Drive cua de bai)
+# model-*.ckpt-*.data = 107 MB  (vuot gioi han 100 MB cua GitHub)
+# facemodel.pkl sinh ra o Buoc 5, va chua embedding khuon mat
+Models/*
+!Models/.gitkeep
+
+# ---- Moi truong Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- File tam ----
+/tmp/
+*.log
+split.pkl
+test_cam.py
+test_file.py
+
+# ---- He dieu hanh ----
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# ---- IDE ----
+.vscode/
+.idea/
